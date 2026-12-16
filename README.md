@@ -47,6 +47,7 @@ I build web apps and dashboards end to end — clean REST APIs on the back, fast
 | Project | What it does | Stack |
 | --- | --- | --- |
 | [enterprise](https://github.com/SURYaDob/enterprise) | Enterprise and admission management system for C-DAC with JWT auth, role-based access and audit logs | Java 17, Spring Boot 3, MySQL, Docker |
+| [job-portal](https://github.com/SURYaDob/job-portal) | Full stack job portal: job search, resume upload, applicant tracking and recruiter dashboard | Spring Boot 3, Spring Security, JWT, H2/MySQL, JavaScript |
 | [dreamzhub-frontend](https://github.com/SURYaDob/dreamzhub-frontend) | Dropshipping analytics dashboard: revenue, ad spend, orders, stock and profit in one place | React 19, TypeScript, Vite, MUI, Recharts |
 | [stockmate-pro](https://github.com/SURYaDob/stockmate-pro) | Desktop inventory management app with 4 user roles and automated tests | Electron 33, React 18, Express, Prisma, SQLite |
 | [ved-sanjeevani-analytics](https://github.com/SURYaDob/ved-sanjeevani-analytics) | Inventory, sales and marketing analytics with Excel import and 12-sheet reports | Spring Boot, React, MySQL, Electron |
