@@ -1,0 +1,32 @@
+name: Daily profile update
+
+on:
+  schedule:
+    # 02:30 UTC = 08:00 IST, every day
+    - cron: "30 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the profile repo
+        uses: actions/checkout@v4
+
+      - name: Update the daily note
+        run: python3 scripts/daily_update.py
+
+      - name: Commit and push when the file changed
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "No change today."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: daily profile update $(date -u +%Y-%m-%d)"
+          git push
