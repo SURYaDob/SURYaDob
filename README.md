@@ -7,7 +7,7 @@
 I build web apps and dashboards end to end — clean REST APIs on the back, fast and simple UIs on the front.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00d4aa?style=for-the-badge&logo=googlechrome&logoColor=white)](https://suryadob.github.io/resume-portfolio/)
-[![Resume](https://img.shields.io/badge/Resume-PDF-ff6b6b?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](Suraj_Dobale_Full_Stack_Developer.pdf)
+[![Resume](https://img.shields.io/badge/Resume-PDF-ff6b6b?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](Suraj_Dobale.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suraj-dobale-b713b91a6/)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:surajdobale29@gmail.com)
 
@@ -80,8 +80,8 @@ Today's note: Read the error message before you search for a fix.
 
 ## Resume
 
-- 📄 [Resume (PDF)](Suraj_Dobale_Full_Stack_Developer.pdf) — 2 pages, ready to send
-- 📝 [Resume (DOCX)](Suraj_Dobale_Full_Stack_Developer.docx) — editable
+- 📄 [Resume (PDF)](Suraj_Dobale.pdf) — 2 pages, ready to send
+- 📝 [Resume (DOCX)](Suraj_Dobale.docx) — editable
 
 ---
 
