@@ -2,7 +2,7 @@
 
 **Full Stack Developer** · Java · Spring Boot · React · TypeScript · MySQL
 
-Nagpur, India · [Portfolio](https://suryadob.github.io/resume-portfolio/) · [Email](mailto:surajdobale29@gmail.com)
+Nagpur, India · [Portfolio](https://suryadob.github.io/resume-portfolio/) · [Resume (PDF)](Suraj_Dobale_Full_Stack_Developer.pdf) · [Email](mailto:surajdobale29@gmail.com)
 
 I build web apps and dashboards end to end. I work as a Full Stack Developer at Dreamzhub.
 
@@ -22,6 +22,11 @@ Today's note: Read the error message before you search for a fix.
 | [ved-sanjeevani-analytics](https://github.com/SURYaDob/ved-sanjeevani-analytics) | Inventory, sales and marketing analytics with a desktop build | Spring Boot, React, Electron |
 | [universal-financial-dashboard](https://github.com/SURYaDob/universal-financial-dashboard) | Desktop personal finance dashboard | JavaFX, Spring Boot, H2 |
 | [resume-portfolio](https://github.com/SURYaDob/resume-portfolio) | My portfolio website and resume | HTML, CSS, JavaScript |
+
+## Resume
+
+- [Resume (PDF)](Suraj_Dobale_Full_Stack_Developer.pdf) — 2 pages, ready to send
+- [Resume (DOCX)](Suraj_Dobale_Full_Stack_Developer.docx) — editable
 
 ## More about me
 
