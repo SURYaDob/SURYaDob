@@ -74,8 +74,8 @@ I build web apps and dashboards end to end — clean REST APIs on the back, fast
 ## Daily note
 
 <!-- DAILY:START -->
-**Daily note · 16 Dec 2026 · Day 1**
-Today's note: Read the error message before you search for a fix.
+**Daily note · 17 Dec 2026 · Day 2**
+Today's note: Write a small test for the bug before you fix it.
 <!-- DAILY:END -->
 
 ---
